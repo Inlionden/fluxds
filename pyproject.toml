@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fluxds"
+version = "0.1.0"
+description = "Declare a runtime data structure like a config block; swap, compose, and let a cost engine pick the backend. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Chukkala Nikhilesh Krishna", email = "krishna03nikhilesh@gmail.com" }]
+keywords = [
+    "data-structures", "priority-queue", "heap", "skiplist", "leaderboard",
+    "lru-cache", "rate-limiter", "system-design", "lld", "replay-buffer",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []   # zero runtime dependencies, by design
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/Inlionden/fluxds"
+Repository = "https://github.com/Inlionden/fluxds"
+Issues = "https://github.com/Inlionden/fluxds/issues"
+
+[tool.setuptools.packages.find]
+include = ["fluxds*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
